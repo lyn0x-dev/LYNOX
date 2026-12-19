@@ -1,276 +1,76 @@
 <!DOCTYPE html>
 <html lang="ar" dir="rtl">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>المشاريع والأعمال — Lynox</title>
-<meta name="description" content="استكشف أبرز مشاريع Lynox: منصات Full Stack، أنظمة سحابية، واجهات فائقة الأداء، وبوتات أتمتة مخصصة.">
-<meta name="theme-color" content="#08070a">
-<meta name="color-scheme" content="dark">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>المشاريع | Lynox</title>
+<meta name="description" content="مشاريع Lynox: منصات وبوتات شغّالة ونماذج لحلول Full Stack وAPIs وأتمتة.">
+<meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#000000" media="(prefers-color-scheme: dark)">
+<meta name="color-scheme" content="light dark">
 <link rel="canonical" href="https://dev.lynox.org/projects.html">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="ar_EG">
 <meta property="og:site_name" content="Lynox">
-<meta property="og:title" content="المشاريع والأعمال — Lynox">
-<meta property="og:description" content="استكشف أبرز مشاريع Lynox: منصات Full Stack، أنظمة سحابية، واجهات فائقة الأداء، وبوتات أتمتة مخصصة.">
+<meta property="og:title" content="المشاريع | Lynox">
+<meta property="og:description" content="مشاريع Lynox: منصات وبوتات شغّالة ونماذج لحلول Full Stack وAPIs وأتمتة.">
 <meta property="og:url" content="https://dev.lynox.org/projects.html">
 <meta property="og:image" content="https://dev.lynox.org/og.png">
-<meta property="og:image:width" content="1200">
-<meta property="og:image:height" content="630">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="734">
+<meta property="og:image:height" content="442">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="المشاريع والأعمال — Lynox">
-<meta name="twitter:description" content="استكشف أبرز مشاريع Lynox: منصات Full Stack، أنظمة سحابية، واجهات فائقة الأداء، وبوتات أتمتة مخصصة.">
+<meta name="twitter:title" content="المشاريع | Lynox">
+<meta name="twitter:description" content="مشاريع Lynox: منصات وبوتات شغّالة ونماذج لحلول Full Stack وAPIs وأتمتة.">
 <meta name="twitter:image" content="https://dev.lynox.org/og.png">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="avatar.jpg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700;800&family=Space+Grotesk:wght@500;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700;800&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
-<script>
-  document.documentElement.classList.add('js');
-  try {
-    const acc = localStorage.getItem('lynox-accent');
-    if (acc) document.documentElement.setAttribute('data-accent', acc);
-    if (!sessionStorage.getItem('lynox-intro')) document.documentElement.classList.add('intro');
-    if (sessionStorage.getItem('lynox-nav')) {
-      document.documentElement.classList.add('arriving');
-      sessionStorage.removeItem('lynox-nav');
-    }
-  } catch(e) {}
-</script>
+<script>(function(){var d=document.documentElement;try{var t=localStorage.getItem("lx-theme");if(t==="dark"||t==="light")d.setAttribute("data-theme",t);if(!sessionStorage.getItem("lx-intro")&&!matchMedia("(prefers-reduced-motion: reduce)").matches)d.classList.add("intro")}catch(x){}})();</script>
 </head>
 <body>
-  <a class="skip" href="#main">تخطي للمحتوى</a>
-  <div class="loader" aria-hidden="true"><div class="loader-inner"><div class="loader-word">LYNOX</div><div class="loader-bar"><i></i></div><div class="loader-num">000</div></div></div>
-  <div class="curtain" aria-hidden="true"></div>
-  <div class="cursor" aria-hidden="true"><i class="c-dot"></i><i class="c-ring"></i></div>
-  <div class="progress" aria-hidden="true"></div>
-  <div class="cursor-glow" aria-hidden="true"></div>
-
-  <div class="bg" aria-hidden="true">
-    <div class="grid-lines"></div>
-    <div class="blob b1"></div>
-    <div class="blob b2"></div>
-    <div class="blob b3"></div>
+<div class="loader" id="loader" aria-hidden="true"><div class="loader-word">LYNOX</div><div class="loader-bar"><i></i></div><div class="loader-num">000</div></div>
+<a class="skip" href="#top">تخطي للمحتوى</a>
+<header class="top">
+  <div class="bar">
+    <a class="brand" href="index.html">LYNOX</a>
+    <nav class="nav" aria-label="التنقل"><a href="index.html">الرئيسية</a><a href="projects.html" class="on">المشاريع</a><a href="about.html">من أنا</a><a href="contact.html">تواصل</a></nav>
+    <button class="tbtn" id="theme" type="button" aria-label="تبديل بين الأبيض والأسود"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 3a9 9 0 0 1 0 18z" fill="currentColor"/></svg></button>
   </div>
-  <div class="grain" aria-hidden="true"></div>
-
-  <header class="site-header">
-    <div class="wrap">
-      <div class="bar">
-        <a class="brand" href="index.html" aria-label="Lynox — الرئيسية">
-          <img src="avatar.jpg" width="34" height="34" alt="Lynox">
-          <span>LYNOX</span>
-        </a>
-        <a class="status-badge" href="contact.html" title="متاح لقبول مشاريع جديدة واستشارات برمجية">
-          <i class="status-dot"></i>
-          <span>متاح للعمل الحر</span>
-        </a>
-        <nav class="site-nav" aria-label="التنقل الرئيسي">
-          <a href="index.html">الرئيسية</a>
-          <a href="projects.html" aria-current="page">المشاريع</a>
-          <a href="about.html">من أنا</a>
-          <a href="contact.html">تواصل</a>
-        </nav>
-        <div class="header-controls">
-          <button class="ctrl-btn theme-toggle" type="button" data-theme-cycle title="تغيير لون الهوية (ثيم تفاعلي)" aria-label="تغيير لون الهوية">
-            <span class="theme-swatch"></span>
-          </button>
-          <button class="ctrl-btn sound-toggle" type="button" data-sound-toggle title="تفعيل / كتم المؤثرات الصوتية" aria-label="المؤثرات الصوتية">
-            <svg class="s-icon s-on" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"/><path d="M15.54 8.46a5 5 0 0 1 0 7.07"/><path d="M19.07 4.93a10 10 0 0 1 0 14.14"/></svg>
-            <svg class="s-icon s-off" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"/><line x1="23" y1="9" x2="17" y2="15"/><line x1="17" y1="9" x2="23" y2="15"/></svg>
-          </button>
-          <button class="kbd-btn" type="button" data-open-palette aria-label="بحث وأوامر سريعة">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
-            <span class="kbd-label">أوامر</span><kbd>Ctrl K</kbd>
-          </button>
-        </div>
-      </div>
+  <i class="prog" id="prog" aria-hidden="true"></i>
+</header>
+<main class="col" id="top">
+  <div class="ph"><span class="status">أعمال</span><h1>مشاريع شغّالة ونماذج حلول.</h1><p>اللي فوق شغّال فعلًا، واللي تحت نماذج لحلول أقدر أبنيها لمشروعك.</p></div>
+  <section id="work">
+    <h2>الأعمال</h2>
+    <div class="body">
+<div class="row"><div><a class="name" href="https://bot.lynox.org" target="_blank" rel="noopener"><h3 style="display:inline">URANUS BOT</h3><span class="latin" aria-hidden="true"> ↗</span></a><span class="meta">Node.js · TypeScript · WebSocket</span></div><div><span class="live">شغّالة دلوقتي</span><p>منصة وبوت لإدارة الخوادم وأتمتة الإعدادات من لوحة تحكم سريعة.</p></div></div>
+<div class="row"><div><a class="name" href="https://panel.lynox.org" target="_blank" rel="noopener"><h3 style="display:inline">LYNO UP</h3><span class="latin" aria-hidden="true"> ↗</span></a><span class="meta">Node.js · WebSocket</span></div><div><p>لوحة استضافة بوتات Node.js: تشغيل وإيقاف، كونسول مباشر، وقياس الأداء لكل سيرفر.</p></div></div>
+<div class="row"><div><a class="name" href="https://github.com/lyn0x-dev/LYNO_DISCORD_BOT" target="_blank" rel="noopener"><h3 style="display:inline">LYNO BOT</h3><span class="latin" aria-hidden="true"> ↗</span></a><span class="meta">Node.js · Discord</span></div><div><p>بوت ديسكورد من Lynox. الكود على GitHub.</p></div></div>
     </div>
-  </header>
-
-  <main id="main">
-
-    <div class="wrap">
-      <div class="page-head">
-        <span class="kicker reveal" data-scramble>// portfolio &amp; case studies</span>
-        <h1 class="page-title reveal">أعمال مختارة ومشاريع منجزة</h1>
-        <p class="page-lede reveal">نماذج واقعية من الحلول البرمجية التي بنيتها: من المنصات التشغيلية الحية حتى الأنظمة الخلفية المعقدة ولوحات التحكم الذكية.</p>
-
-        <!-- PROJECT FILTERS -->
-        <div class="project-filters reveal" role="tablist" aria-label="تصفية المشاريع">
-          <button class="filter-btn is-active" type="button" data-filter="all">كافة المشاريع</button>
-          <button class="filter-btn" type="button" data-filter="fullstack">تطبيقات Full Stack</button>
-          <button class="filter-btn" type="button" data-filter="backend">أنظمة خلفية وAPIs</button>
-          <button class="filter-btn" type="button" data-filter="bots">بوتات وأتمتة</button>
-          <button class="filter-btn" type="button" data-filter="ui">واجهات وتصميم</button>
-        </div>
-      </div>
-
-      <div class="section tight">
-        <div class="project-grid" id="project-list">
-
-          <div class="card project-item spot reveal featured" data-cat="fullstack">
-            <div class="project-copy">
-              <span class="badge live">● منصة حية قيد التشغيل</span>
-              <h2 class="project-title">URANUS BOT & PLATFORM</h2>
-              <p class="project-desc">منصة سحابية متكاملة وبوت تشغيلي لإدارة الخوادم، أتمتة الإعدادات، والتحكم اللحظي بالأجهزة والعمليات مع لوحة تحكم سريعة.</p>
-              <div class="project-stack"><span class="chip-tag">Node.js</span><span class="chip-tag">TypeScript</span><span class="chip-tag">WebSocket</span><span class="chip-tag">Linux / Bash</span><span class="chip-tag">TailwindCSS</span></div>
-              <a class="more" href="https://lynox.hidenplay.net/" target="_blank" rel="noopener">معاينة المنصة الحية <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M17 17 7 7M7 17V7h10"/></svg></a>
-            </div>
-            <div class="preview" aria-hidden="true">
-            <div class="preview-bar"><span class="dot r"></span><span class="dot y"></span><span class="dot g"></span><span class="preview-url">lynox.hidenplay.net</span></div>
-            <div class="preview-body"><div class="sb"><i></i><i></i><i></i><i></i></div><div class="mn"><b></b><b></b><b></b></div></div>
-          </div>
-          </div>
-
-          <div class="card project-item spot reveal" data-cat="fullstack">
-            <div class="project-copy">
-              <span class="badge featured">SaaS Platform</span>
-              <h2 class="project-title">NEXUS CLOUD DASHBOARD</h2>
-              <p class="project-desc">لوحة تحكم إدارية سحابية متطورة تتيح للشركات تحليل البيانات بزمن حقيقي، إدارة الصلاحيات المتعددة، ورسم خرائط الأداء التفاعلية.</p>
-              <div class="project-stack"><span class="chip-tag">React / Next.js</span><span class="chip-tag">FastAPI</span><span class="chip-tag">PostgreSQL</span><span class="chip-tag">Redis</span><span class="chip-tag">Chart.js</span></div>
-              <a class="more" href="contact.html?project=nexus">طلب حل مماثل <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M17 17 7 7M7 17V7h10"/></svg></a>
-            </div>
-            
-          <div class="project-mockup" aria-hidden="true">
-            <div class="mockup-header"><span class="dot r"></span><span class="dot y"></span><span class="dot g"></span><span class="mockup-title">NEXUS CLOUD DASHBOARD</span></div>
-            <div class="mockup-content"><div class="mock-grid"><div class="mock-sidebar"></div><div class="mock-main"><i></i><i></i></div></div></div>
-          </div>
-          </div>
-
-          <div class="card project-item spot reveal" data-cat="backend">
-            <div class="project-copy">
-              <span class="badge">High Performance</span>
-              <h2 class="project-title">PULSE API GATEWAY & AUTH</h2>
-              <p class="project-desc">خادم وسيط فائق الأداء للواجهات البرمجية مزود بنظام مصادقة JWT مزدوج، حماية ضد هجمات DDoS، وتوثيق تفاعلي فوري.</p>
-              <div class="project-stack"><span class="chip-tag">Go / Node.js</span><span class="chip-tag">Docker</span><span class="chip-tag">Rate-Limiting</span><span class="chip-tag">RESTful</span><span class="chip-tag">Swagger</span></div>
-              <a class="more" href="contact.html?project=pulse">طلب معمارية مماثلة <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M17 17 7 7M7 17V7h10"/></svg></a>
-            </div>
-            
-          <div class="project-mockup" aria-hidden="true">
-            <div class="mockup-header"><span class="dot r"></span><span class="dot y"></span><span class="dot g"></span><span class="mockup-title">PULSE API GATEWAY & AUTH</span></div>
-            <div class="mockup-content"><div class="mock-grid"><div class="mock-sidebar"></div><div class="mock-main"><i></i><i></i></div></div></div>
-          </div>
-          </div>
-
-          <div class="card project-item spot reveal" data-cat="fullstack">
-            <div class="project-copy">
-              <span class="badge">FinTech Solution</span>
-              <h2 class="project-title">CYBERPAY CHECKOUT ENGINE</h2>
-              <p class="project-desc">محرك دفع وتكامل مالي سلس يربط المتاجر الإلكترونية بعدة بوابات دفع دولية ومحلية، مع دعم Webhooks وتأكيد العمليات المشفرة.</p>
-              <div class="project-stack"><span class="chip-tag">TypeScript</span><span class="chip-tag">Stripe API</span><span class="chip-tag">PostgreSQL</span><span class="chip-tag">Webhook Engine</span><span class="chip-tag">Security</span></div>
-              <a class="more" href="contact.html?project=cyberpay">استفسر عن الحل <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M17 17 7 7M7 17V7h10"/></svg></a>
-            </div>
-            
-          <div class="project-mockup" aria-hidden="true">
-            <div class="mockup-header"><span class="dot r"></span><span class="dot y"></span><span class="dot g"></span><span class="mockup-title">CYBERPAY CHECKOUT ENGINE</span></div>
-            <div class="mockup-content"><div class="mock-grid"><div class="mock-sidebar"></div><div class="mock-main"><i></i><i></i></div></div></div>
-          </div>
-          </div>
-
-          <div class="card project-item spot reveal" data-cat="bots">
-            <div class="project-copy">
-              <span class="badge live">Automation & Bot</span>
-              <h2 class="project-title">SENTINEL SERVER BOT</h2>
-              <p class="project-desc">روبوت ذكي لمراقبة صحة الخوادم وإرسال تنبيهات فورية عبر تيليجرام مع تقارير حية عن استهلاك الذاكرة والمعالج والأعطال.</p>
-              <div class="project-stack"><span class="chip-tag">Python</span><span class="chip-tag">Telegram Bot API</span><span class="chip-tag">Linux Daemon</span><span class="chip-tag">SQLite</span><span class="chip-tag">AsyncIO</span></div>
-              <a class="more" href="contact.html?project=sentinel">طلب بوت مخصص <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M17 17 7 7M7 17V7h10"/></svg></a>
-            </div>
-            
-          <div class="project-mockup" aria-hidden="true">
-            <div class="mockup-header"><span class="dot r"></span><span class="dot y"></span><span class="dot g"></span><span class="mockup-title">SENTINEL SERVER BOT</span></div>
-            <div class="mockup-content"><div class="mock-grid"><div class="mock-sidebar"></div><div class="mock-main"><i></i><i></i></div></div></div>
-          </div>
-          </div>
-
-          <div class="card project-item spot reveal" data-cat="ui">
-            <div class="project-copy">
-              <span class="badge">UI / Design System</span>
-              <h2 class="project-title">AURORA DARK UI KIT</h2>
-              <p class="project-desc">نظام تصميم ومكتبة مكونات ويب تفاعلية مبنية بأداء فائق وتأثيرات زجاجية (Glassmorphism) سينمائية بدون أي إبطاء للمتصفح.</p>
-              <div class="project-stack"><span class="chip-tag">Vanilla CSS</span><span class="chip-tag">Modern JS</span><span class="chip-tag">A11y</span><span class="chip-tag">SVG Animation</span><span class="chip-tag">Responsive</span></div>
-              <a class="more" href="contact.html?project=aurora">تصميم واجهة مخصصة <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M17 17 7 7M7 17V7h10"/></svg></a>
-            </div>
-            
-          <div class="project-mockup" aria-hidden="true">
-            <div class="mockup-header"><span class="dot r"></span><span class="dot y"></span><span class="dot g"></span><span class="mockup-title">AURORA DARK UI KIT</span></div>
-            <div class="mockup-content"><div class="mock-grid"><div class="mock-sidebar"></div><div class="mock-main"><i></i><i></i></div></div></div>
-          </div>
-          </div>
-        </div>
-      </div>
-
-      <!-- GITHUB LIVE REPOS -->
-      <section class="section tight" data-gh hidden>
-        <div class="section-head reveal">
-          <div>
-            <span class="kicker" data-scramble>// open source</span>
-            <h2 class="section-title small">مستودعات برمجية مفتوحة المصدر</h2>
-          </div>
-        </div>
-        <ul class="repo-list" data-gh-list></ul>
-      </section>
-
-      <!-- BOTTOM CTA -->
-      <section class="cta reveal">
-        <h2 class="cta-text">هل لديك مشروع ترغب في تنفيذه بنفس هذه المعايير؟</h2>
-        <p class="cta-sub">دعنا نتحدث عن فكرتك ونحولها إلى واقع ملموس في وقت قياسي.</p>
-        <div class="actions">
-          <a class="btn btn-primary" href="contact.html" data-magnetic>اطلب مشروعك الآن <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg></a>
-        </div>
-      </section>
-
+  </section>
+  <section id="samples">
+    <h2>نماذج حلول</h2>
+    <div class="body">
+<div class="chips"><button class="chip" type="button" data-f="all" aria-pressed="true">الكل</button><button class="chip" type="button" data-f="fullstack" aria-pressed="false">Full Stack</button><button class="chip" type="button" data-f="backend" aria-pressed="false">Backend وAPIs</button><button class="chip" type="button" data-f="bots" aria-pressed="false">بوتات</button><button class="chip" type="button" data-f="ui" aria-pressed="false">واجهات</button></div>
+<div class="row" data-cat="fullstack"><div><h3>NEXUS CLOUD DASHBOARD</h3><span class="meta">SaaS · React / Next.js · FastAPI · PostgreSQL</span></div><div><p>لوحة تحكم سحابية لتحليل البيانات بزمن حقيقي وإدارة الصلاحيات والخرائط التفاعلية.</p><a class="more" href="contact.html?project=nexus">طلب حل مماثل ←</a></div></div>
+<div class="row" data-cat="backend"><div><h3>PULSE API GATEWAY</h3><span class="meta">Go / Node.js · Docker · JWT · Swagger</span></div><div><p>خادم وسيط سريع بمصادقة JWT مزدوجة وحماية ضد DDoS وتوثيق تفاعلي.</p><a class="more" href="contact.html?project=pulse">طلب حل مماثل ←</a></div></div>
+<div class="row" data-cat="fullstack"><div><h3>CYBERPAY CHECKOUT</h3><span class="meta">TypeScript · Stripe API · Webhooks</span></div><div><p>محرك دفع يربط المتاجر ببوابات دفع متعددة مع Webhooks وتأكيد مشفّر للعمليات.</p><a class="more" href="contact.html?project=cyberpay">طلب حل مماثل ←</a></div></div>
+<div class="row" data-cat="bots"><div><h3>SENTINEL SERVER BOT</h3><span class="meta">Python · Telegram Bot API · SQLite</span></div><div><p>بوت يراقب صحة الخوادم ويرسل تنبيهات فورية بالذاكرة والمعالج والأعطال.</p><a class="more" href="contact.html?project=sentinel">طلب حل مماثل ←</a></div></div>
+<div class="row" data-cat="ui"><div><h3>AURORA DARK UI KIT</h3><span class="meta">Vanilla CSS · Modern JS · A11y</span></div><div><p>نظام تصميم ومكتبة مكونات خفيفة وسريعة بدون أي إبطاء للمتصفح.</p><a class="more" href="contact.html?project=aurora">طلب حل مماثل ←</a></div></div>
     </div>
-  </main>
+  </section>
 
-  <footer class="site-footer">
-    <div class="wrap">
-      <div class="foot-main">
-        <div class="foot-brand">
-          <div class="foot-logo"><img src="avatar.jpg" width="28" height="28" alt=""><span>LYNOX</span></div>
-          <p class="foot-tagline">Simplicity is the soul of efficiency.</p>
-        </div>
-        <div class="foot-nav-groups">
-          <div class="foot-col">
-            <span class="foot-h">التنقل السريع</span>
-            <a href="index.html">الرئيسية</a>
-            <a href="projects.html">المشاريع</a>
-            <a href="about.html">من أنا والخبرات</a>
-            <a href="contact.html">تواصل وطلب مشروع</a>
-          </div>
-          <div class="foot-col">
-            <span class="foot-h">الخدمات</span>
-            <span>تطوير Full Stack</span>
-            <span>واجهات فائقة السرعة</span>
-            <span>بناء APIs وأتمتة</span>
-          </div>
-        </div>
-      </div>
-      <div class="foot-sub">
-        <span>© <span data-year>2026</span> Lynox — كود نظيف وتصميم بمعايير عالمية</span>
-        <span>مبني بأداء فائق وخالي من الاعتماديات الثقيلة</span>
-      </div>
-    </div>
-  </footer>
-
-  <dialog id="palette" class="palette" aria-label="التنقل السريع">
-    <div class="pal-box">
-      <div class="pal-head">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
-        <input id="pal-input" class="pal-input" type="text" placeholder="اكتب أمراً أو ابحث عن صفحة (جرّب theme أو projects أو contact)..." autocomplete="off" role="combobox" aria-expanded="true" aria-controls="pal-list">
-      </div>
-      <ul id="pal-list" class="pal-list" role="listbox" aria-label="النتائج"></ul>
-      <div class="pal-foot">
-        <span><kbd>↑</kbd> <kbd>↓</kbd> للتنقل</span>
-        <span><kbd>Enter</kbd> للاختيار</span>
-        <span><kbd>Esc</kbd> للإغلاق</span>
-      </div>
-    </div>
-  </dialog>
-
-  <script src="config.js"></script>
-  <script src="app.js"></script>
+</main>
+<footer class="col">
+  <span>© <span id="yr">2026</span> Lynox</span>
+  <span class="latin">Simplicity is the soul of efficiency.</span>
+  <a href="#top">للأعلى ↑</a>
+</footer>
+<nav class="tabs" aria-label="التنقل السريع"><a href="index.html">الرئيسية</a><a href="projects.html" class="on">المشاريع</a><a href="about.html">من أنا</a><a href="contact.html">تواصل</a></nav>
+<script src="app.js"></script>
 </body>
 </html>

@@ -1,212 +1,81 @@
 <!DOCTYPE html>
 <html lang="ar" dir="rtl">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>من أنا والخبرات — Lynox</title>
-<meta name="description" content="تعرف على Lynox: فلسفة العمل، التقنيات التي يتقنها، وخبرته في بناء أنظمة الويب عالية الأداء.">
-<meta name="theme-color" content="#08070a">
-<meta name="color-scheme" content="dark">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>من أنا | Lynox</title>
+<meta name="description" content="تعرف على Lynox: طريقة الشغل والتقنيات والخبرات في بناء أنظمة الويب السريعة.">
+<meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#000000" media="(prefers-color-scheme: dark)">
+<meta name="color-scheme" content="light dark">
 <link rel="canonical" href="https://dev.lynox.org/about.html">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="ar_EG">
 <meta property="og:site_name" content="Lynox">
-<meta property="og:title" content="من أنا والخبرات — Lynox">
-<meta property="og:description" content="تعرف على Lynox: فلسفة العمل، التقنيات التي يتقنها، وخبرته في بناء أنظمة الويب عالية الأداء.">
+<meta property="og:title" content="من أنا | Lynox">
+<meta property="og:description" content="تعرف على Lynox: طريقة الشغل والتقنيات والخبرات في بناء أنظمة الويب السريعة.">
 <meta property="og:url" content="https://dev.lynox.org/about.html">
 <meta property="og:image" content="https://dev.lynox.org/og.png">
-<meta property="og:image:width" content="1200">
-<meta property="og:image:height" content="630">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="734">
+<meta property="og:image:height" content="442">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="من أنا والخبرات — Lynox">
-<meta name="twitter:description" content="تعرف على Lynox: فلسفة العمل، التقنيات التي يتقنها، وخبرته في بناء أنظمة الويب عالية الأداء.">
+<meta name="twitter:title" content="من أنا | Lynox">
+<meta name="twitter:description" content="تعرف على Lynox: طريقة الشغل والتقنيات والخبرات في بناء أنظمة الويب السريعة.">
 <meta name="twitter:image" content="https://dev.lynox.org/og.png">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="avatar.jpg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700;800&family=Space+Grotesk:wght@500;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700;800&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
-<script>
-  document.documentElement.classList.add('js');
-  try {
-    const acc = localStorage.getItem('lynox-accent');
-    if (acc) document.documentElement.setAttribute('data-accent', acc);
-    if (!sessionStorage.getItem('lynox-intro')) document.documentElement.classList.add('intro');
-    if (sessionStorage.getItem('lynox-nav')) {
-      document.documentElement.classList.add('arriving');
-      sessionStorage.removeItem('lynox-nav');
-    }
-  } catch(e) {}
-</script>
+<script>(function(){var d=document.documentElement;try{var t=localStorage.getItem("lx-theme");if(t==="dark"||t==="light")d.setAttribute("data-theme",t);if(!sessionStorage.getItem("lx-intro")&&!matchMedia("(prefers-reduced-motion: reduce)").matches)d.classList.add("intro")}catch(x){}})();</script>
 </head>
 <body>
-  <a class="skip" href="#main">تخطي للمحتوى</a>
-  <div class="loader" aria-hidden="true"><div class="loader-inner"><div class="loader-word">LYNOX</div><div class="loader-bar"><i></i></div><div class="loader-num">000</div></div></div>
-  <div class="curtain" aria-hidden="true"></div>
-  <div class="cursor" aria-hidden="true"><i class="c-dot"></i><i class="c-ring"></i></div>
-  <div class="progress" aria-hidden="true"></div>
-  <div class="cursor-glow" aria-hidden="true"></div>
-
-  <div class="bg" aria-hidden="true">
-    <div class="grid-lines"></div>
-    <div class="blob b1"></div>
-    <div class="blob b2"></div>
-    <div class="blob b3"></div>
+<div class="loader" id="loader" aria-hidden="true"><div class="loader-word">LYNOX</div><div class="loader-bar"><i></i></div><div class="loader-num">000</div></div>
+<a class="skip" href="#top">تخطي للمحتوى</a>
+<header class="top">
+  <div class="bar">
+    <a class="brand" href="index.html">LYNOX</a>
+    <nav class="nav" aria-label="التنقل"><a href="index.html">الرئيسية</a><a href="projects.html">المشاريع</a><a href="about.html" class="on">من أنا</a><a href="contact.html">تواصل</a></nav>
+    <button class="tbtn" id="theme" type="button" aria-label="تبديل بين الأبيض والأسود"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 3a9 9 0 0 1 0 18z" fill="currentColor"/></svg></button>
   </div>
-  <div class="grain" aria-hidden="true"></div>
-
-  <header class="site-header">
-    <div class="wrap">
-      <div class="bar">
-        <a class="brand" href="index.html" aria-label="Lynox — الرئيسية">
-          <img src="avatar.jpg" width="34" height="34" alt="Lynox">
-          <span>LYNOX</span>
-        </a>
-        <a class="status-badge" href="contact.html" title="متاح لقبول مشاريع جديدة واستشارات برمجية">
-          <i class="status-dot"></i>
-          <span>متاح للعمل الحر</span>
-        </a>
-        <nav class="site-nav" aria-label="التنقل الرئيسي">
-          <a href="index.html">الرئيسية</a>
-          <a href="projects.html">المشاريع</a>
-          <a href="about.html" aria-current="page">من أنا</a>
-          <a href="contact.html">تواصل</a>
-        </nav>
-        <div class="header-controls">
-          <button class="ctrl-btn theme-toggle" type="button" data-theme-cycle title="تغيير لون الهوية (ثيم تفاعلي)" aria-label="تغيير لون الهوية">
-            <span class="theme-swatch"></span>
-          </button>
-          <button class="ctrl-btn sound-toggle" type="button" data-sound-toggle title="تفعيل / كتم المؤثرات الصوتية" aria-label="المؤثرات الصوتية">
-            <svg class="s-icon s-on" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"/><path d="M15.54 8.46a5 5 0 0 1 0 7.07"/><path d="M19.07 4.93a10 10 0 0 1 0 14.14"/></svg>
-            <svg class="s-icon s-off" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"/><line x1="23" y1="9" x2="17" y2="15"/><line x1="17" y1="9" x2="23" y2="15"/></svg>
-          </button>
-          <button class="kbd-btn" type="button" data-open-palette aria-label="بحث وأوامر سريعة">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
-            <span class="kbd-label">أوامر</span><kbd>Ctrl K</kbd>
-          </button>
-        </div>
-      </div>
+  <i class="prog" id="prog" aria-hidden="true"></i>
+</header>
+<main class="col" id="top">
+  <div class="ph"><span class="status">من أنا</span><h1>مهندس برمجيات، بحب البساطة.</h1><p>الكود النضيف والمعمارية المتينة والتجربة اللي من غير عقبات.</p></div>
+  <section id="bio">
+    <h2>عنّي</h2>
+    <div class="body">
+<p style="color:var(--fg)">أنا Lynox، مهندس برمجيات ومطور Full Stack. بشوف البرمجة حل للمشاكل المعقدة بأبسط طريقة وأنضفها. مبكتفيش بكود يشتغل، بهتم بالمعمارية وسرعة الأداء وسهولة الصيانة.</p><p style="margin-top:14px">اشتغلت على منصات ويب وخوادم وسيطة وبوتات وأنظمة أتمتة. نجاح أي منتج بيبدأ من فهم المستخدم وهدف الشغل الحقيقي.</p><div class="facts"><div><b>+25</b>مشروع</div><div><b>3+</b>سنوات خبرة</div><div><b>99.9%</b>استقرار الأنظمة</div></div>
     </div>
-  </header>
-
-  <main id="main">
-
-    <div class="wrap">
-      <div class="page-head">
-        <span class="kicker reveal" data-scramble>// about developer</span>
-        <h1 class="page-title reveal">الشغف، الخبرة، وفلسفة البناء</h1>
-        <p class="page-lede reveal">مهندس برمجيات ومطور Full Stack أركز على الحلول الجذرية، الكود المستدام، وتجربة المستخدم الخالية من العقبات.</p>
-      </div>
-
-      <div class="about-grid">
-        <aside class="card profile reveal">
-          <figure class="portrait" data-tilt>
-            <img src="avatar.jpg" width="736" height="766" alt="صورة Lynox الشخصية">
-            <img class="gl g1" src="avatar.jpg" alt="" aria-hidden="true"><img class="gl g2" src="avatar.jpg" alt="" aria-hidden="true">
-            <span class="corner tl"></span><span class="corner tr"></span><span class="corner bl"></span><span class="corner br"></span>
-          </figure>
-          <h2>Lynox</h2>
-          <p class="role" dir="ltr">Lead Full Stack Developer</p>
-          <div class="profile-stats">
-            <div><strong>+25</strong><span>مشروع</span></div>
-            <div><strong>99.9%</strong><span>استقرار</span></div>
-            <div><strong>3+</strong><span>سنوات</span></div>
-          </div>
-          <div class="actions">
-            <a class="btn btn-primary" href="contact.html">تواصل معايا</a>
-            <a class="btn btn-ghost" data-cv hidden href="#">السيرة الذاتية (CV)</a>
-          </div>
-        </aside>
-
-        <div style="display:grid;gap:18px">
-          <section class="card prose reveal">
-            <h2 class="card-title">عنّي ورؤيتي في العمل</h2>
-            <p>أنا Lynox، مهندس برمجيات ومطور Full Stack أرى البرمجة كفن هندسي لحل المشكلات المعقدة بأبسط الطرق وأكثرها أناقة. لا أكتفي بمجرد كتابة كود يؤدي الغرض، بل أهتم بمتانة المعمارية، سرعة المعالجة، وسهولة القراءة والصيانة لسنوات قادمة.</p>
-            <p>على مدار مسيرتي طوّرت منصات ويب، خوادم وسيطة، وبوتات وأنظمة أتمتة خفيفة وسريعة. أؤمن بأن نجاح أي منتج تقني يبدأ من فهم عميق لاحتياجات المستخدم وأهداف العمل الحقيقية.</p>
-          </section>
-
-          <section class="card spot reveal">
-            <h2 class="card-title">المحطات والمسيرة</h2>
-            <div class="milestones-grid">
-          <div class="mile-card card spot reveal">
-            <span class="mile-step">01</span>
-            <h3>البداية والشغف بالهندسة</h3>
-            <p>انطلاق الرحلة من حب استكشاف خوارزميات النظم، وفهم كواليس المعالجة والشبكات وعلوم الحاسب من العمق.</p>
-          </div>
-          <div class="mile-card card spot reveal">
-            <span class="mile-step">02</span>
-            <h3>احتراف Full Stack والأداء العالي</h3>
-            <p>بناء وتطوير عشرات الحلول البرمجية، التخصص في ربط الـ APIs المعقدة بواجهات مستخدم سلسة وخفيفة الوزن.</p>
-          </div>
-          <div class="mile-card card spot reveal">
-            <span class="mile-step">03</span>
-            <h3>التركيز على حل مشاكل البيزنس الحقيقية</h3>
-            <p>العمل مع عملاء ومشاريع تقنية كشريك استراتيجي يضمن أعلى عائد استثماري وسرعة وصول للسوق (Time to Market).</p>
-          </div>
-            </div>
-          </section>
-
-          <section class="card reveal" data-stack>
-            <h2 class="card-title">المهارات والتقنيات التي أتقنها</h2>
-            <div data-stack-list></div>
-          </section>
-
-          <section class="card reveal" data-exp>
-            <h2 class="card-title">المسار المهني وسجل الخبرات</h2>
-            <ul class="timeline" data-exp-list></ul>
-          </section>
-        </div>
-      </div>
+  </section>
+  <section id="path">
+    <h2>المحطات</h2>
+    <div class="body">
+<div class="row"><h3>01 · البداية والشغف بالهندسة</h3><p>حب استكشاف الأنظمة والشبكات وعلوم الحاسب من العمق.</p></div><div class="row"><h3>02 · احتراف Full Stack والأداء</h3><p>ربط الـ APIs المعقدة بواجهات سلسة وخفيفة.</p></div><div class="row"><h3>03 · حل مشاكل بيزنس حقيقية</h3><p>شغل مع عملاء كشريك يضمن أعلى عائد وأسرع وصول للسوق.</p></div>
     </div>
-  </main>
-
-  <footer class="site-footer">
-    <div class="wrap">
-      <div class="foot-main">
-        <div class="foot-brand">
-          <div class="foot-logo"><img src="avatar.jpg" width="28" height="28" alt=""><span>LYNOX</span></div>
-          <p class="foot-tagline">Simplicity is the soul of efficiency.</p>
-        </div>
-        <div class="foot-nav-groups">
-          <div class="foot-col">
-            <span class="foot-h">التنقل السريع</span>
-            <a href="index.html">الرئيسية</a>
-            <a href="projects.html">المشاريع</a>
-            <a href="about.html">من أنا والخبرات</a>
-            <a href="contact.html">تواصل وطلب مشروع</a>
-          </div>
-          <div class="foot-col">
-            <span class="foot-h">الخدمات</span>
-            <span>تطوير Full Stack</span>
-            <span>واجهات فائقة السرعة</span>
-            <span>بناء APIs وأتمتة</span>
-          </div>
-        </div>
-      </div>
-      <div class="foot-sub">
-        <span>© <span data-year>2026</span> Lynox — كود نظيف وتصميم بمعايير عالمية</span>
-        <span>مبني بأداء فائق وخالي من الاعتماديات الثقيلة</span>
-      </div>
+  </section>
+  <section id="stack">
+    <h2>التقنيات</h2>
+    <div class="body">
+<div class="row"><h3>Backend & Systems</h3><p>Node.js · TypeScript · Python · FastAPI · PostgreSQL · Redis · Docker</p></div><div class="row"><h3>Frontend & UI</h3><p>JavaScript (ESNext) · React / Next.js · TailwindCSS · CSS · Web Performance</p></div><div class="row"><h3>Architecture & Tools</h3><p>REST APIs · Microservices · Git & CI/CD · Linux / Bash · WebSocket · Security</p></div>
     </div>
-  </footer>
-
-  <dialog id="palette" class="palette" aria-label="التنقل السريع">
-    <div class="pal-box">
-      <div class="pal-head">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
-        <input id="pal-input" class="pal-input" type="text" placeholder="اكتب أمراً أو ابحث عن صفحة (جرّب theme أو projects أو contact)..." autocomplete="off" role="combobox" aria-expanded="true" aria-controls="pal-list">
-      </div>
-      <ul id="pal-list" class="pal-list" role="listbox" aria-label="النتائج"></ul>
-      <div class="pal-foot">
-        <span><kbd>↑</kbd> <kbd>↓</kbd> للتنقل</span>
-        <span><kbd>Enter</kbd> للاختيار</span>
-        <span><kbd>Esc</kbd> للإغلاق</span>
-      </div>
+  </section>
+  <section id="exp">
+    <h2>الخبرات</h2>
+    <div class="body">
+<div class="row"><div><h3>Lead Full Stack Developer</h3><span class="meta">Freelance &amp; Solutions</span></div><div><span class="per">2023 — الآن</span><p>منصات ويب ولوحات تحكم وبوتات أتمتة عالية الموثوقية لعملاء متنوعين.</p></div></div><div class="row"><div><h3>Backend & Automation Engineer</h3><span class="meta">Independent Projects</span></div><div><span class="per">2022 — 2023</span><p>APIs سريعة وقواعد بيانات وربط خدمات سحابية باستقرار 99.9%.</p></div></div><div class="row"><div><h3>Frontend Developer</h3><span class="meta">Digital Craft</span></div><div><span class="per">2021 — 2022</span><p>واجهات متجاوبة وسريعة مع تركيز على تجربة المستخدم.</p></div></div>
     </div>
-  </dialog>
+  </section>
 
-  <script src="config.js"></script>
-  <script src="app.js"></script>
+</main>
+<footer class="col">
+  <span>© <span id="yr">2026</span> Lynox</span>
+  <span class="latin">Simplicity is the soul of efficiency.</span>
+  <a href="#top">للأعلى ↑</a>
+</footer>
+<nav class="tabs" aria-label="التنقل السريع"><a href="index.html">الرئيسية</a><a href="projects.html">المشاريع</a><a href="about.html" class="on">من أنا</a><a href="contact.html">تواصل</a></nav>
+<script src="app.js"></script>
 </body>
 </html>
